@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "flowcheck": {
+      "command": "npx",
+      "args": ["-y", "@flowcheck/mcp-server"],
+      "env": {
+        "FLOWCHECK_API_KEY": "${FLOWCHECK_API_KEY}"
+      }
+    }
+  }
+}

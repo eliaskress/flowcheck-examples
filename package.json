@@ -1,0 +1,18 @@
+{
+  "name": "flowcheck-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "balance": "tsx examples/balance.ts",
+    "reconciliation": "tsx examples/reconciliation.ts",
+    "webhooks": "tsx examples/webhooks.ts",
+    "cashflow": "tsx examples/cashflow.ts",
+    "agent": "tsx examples/agent.ts"
+  },
+  "dependencies": {
+    "@flowcheck/sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  }
+}
