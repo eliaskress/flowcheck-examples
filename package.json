@@ -1,0 +1,16 @@
+{
+  "name": "flowcheck-examples",
+  "version": "1.0.0",
+  "description": "Example scripts for the FlowCheck API",
+  "type": "module",
+  "scripts": {
+    "quick-start": "node examples/quick-start.mjs",
+    "reconciliation": "node examples/reconciliation-check.mjs",
+    "cashflow": "node examples/daily-cashflow-report.mjs",
+    "webhooks": "node examples/webhook-setup.mjs",
+    "agent": "node examples/ai-agent-monitor.mjs",
+    "sync": "node examples/full-sync.mjs"
+  },
+  "keywords": ["flowcheck", "stripe", "plaid", "reconciliation", "fintech"],
+  "license": "MIT"
+}
